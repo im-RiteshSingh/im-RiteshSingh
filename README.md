@@ -2,121 +2,59 @@
 
 ### Java & Full Stack Developer | Computer Science Graduate
 
-I'm a Computer Science graduate passionate about building practical software solutions and web applications.
-
-I enjoy solving problems, learning new technologies, and turning ideas into functional products. I have independently developed and deployed websites for real-world businesses, and I'm currently strengthening my Java, Data Structures & Algorithms, and backend development skills.
+Computer Science graduate passionate about software development and building practical web applications. Experienced in developing and deploying business websites. Currently strengthening my Java, DSA and backend development skills.
 
 - 🎓 B.Tech in Computer Science & Engineering (2022–2026)
-- 💻 Interested in Java Development and Full Stack Engineering
-- 🚀 Experience building and deploying real-world websites
-- 🌱 Currently focusing on Java, DSA, SQL and backend development
-- 🤝 Open to entry-level software engineering opportunities
+- 💻 Interested in Software Engineering and Java Development
+- 🌱 Currently learning Java, DSA and backend technologies
+- 🤝 Open to entry-level opportunities
 
 ---
 
-## 🛠️ Technical Skills
+## 🛠️ Tech Stack
 
-**Programming Languages**
-- Java
-- C
-- JavaScript
+**Languages:** Java · C · JavaScript · TypeScript
 
-**Frontend Development**
-- HTML5
-- CSS3
-- React.js
-- TypeScript
-- Tailwind CSS
+**Frontend:** React.js · HTML5 · CSS3 · Tailwind CSS
 
-**Backend Development**
-- Node.js
-- REST APIs
+**Backend:** Node.js · Express.js · REST APIs
 
-**Databases & Tools**
-- MySQL / SQL
-- Git & GitHub
-- Cloudinary
+**Database & Tools:** SQL · MongoDB · Firebase · Git · GitHub
 
 ---
 
 ## 🚀 Featured Projects
 
-### 1. LifeSave Homecare – Business Website
+**01. LifeSave Homecare**  
+Homecare service business website.
 
-Website for LifeSave Home Care Pvt. Ltd.
+[Live Website](https://lifesavehomecare.com)
 
-- Developed a business-focused web experience.
-- Worked on responsive layouts and user-friendly navigation.
-- Built a professional online presence for homecare services.
+**02. NTRL – Nirvan Testing & Research Laboratory**  
+Corporate website showcasing laboratory services, certifications and infrastructure.
 
-**Tech:** React, TypeScript
+[Live Website](https://ntrlindia.in) · [GitHub](https://github.com/im-RiteshSingh/ntrl-website)
 
-🔗 [Live Website](https://lifesavehomecare.com)
+**03. Vayoda Real Estate**  
+Real estate website focused on property presentation and customer enquiries.
 
-### 2. NTRL – Corporate Website
+[GitHub](https://github.com/im-RiteshSingh/vayoda-real-estate-website)
 
-Corporate website for Nirvan Testing & Research Laboratory Pvt. Ltd.
+**04. Jindal Steel**  
+Business website showcasing steel products and services.
 
-- Developed a responsive multi-page business website.
-- Implemented service, certification, project and contact sections.
-- Focused on usability, SEO and responsive design.
+[Live Website](https://jindal-steel-mauve.vercel.app) · [GitHub](https://github.com/im-RiteshSingh/jindal-steel-website)
 
-**Tech:** React, TypeScript, Tailwind CSS, Vite
+**05. CareSaathi**  
+Homecare management platform for appointments, staff, billing and business operations.
 
-🔗 [Live Website](https://ntrlindia.in) | [GitHub Repository](https://github.com/im-RiteshSingh/ntrl-website)
-
-### 3. Vayoda Real Estate – Real Estate Website
-
-A real estate website designed to showcase properties and provide an accessible experience for potential buyers.
-
-- Developed a property-focused website.
-- Worked on property presentation and responsive layouts.
-- Focused on creating a professional real estate web experience.
-
-**Tech:** React, TypeScript, Vite
-
-🔗 [GitHub Repository](https://github.com/im-RiteshSingh/vayoda-real-estate-website)
-
-### 4. Jindal Steel – Business Website
-
-Business website for Jindal Steel Pipe Co.
-
-- Developed product and service presentation sections.
-- Integrated contact, WhatsApp and location features.
-- Built a responsive interface for business customers.
-
-**Tech:** React, JavaScript, Web Technologies
-
-🔗 [Live Website](https://jindal-steel-mauve.vercel.app) | [GitHub Repository](https://github.com/im-RiteshSingh/jindal-steel-website)
-
-### 5. CareSaathi – Homecare Management Platform
-
-A homecare business management platform focused on appointments, staff, billing and operational workflows.
-
-- Working on a platform for homecare business operations.
-- Focused on appointment management and administrative workflows.
-- Building authentication and data management functionality.
-
-**Tech:** React, TypeScript, Firebase, Node.js
-
-🔗 [Project](https://caresaathi.ai.studio/)
-
----
-
-## 📚 Currently Learning
-
-- Java Programming
-- Data Structures & Algorithms
-- Object-Oriented Programming
-- Database Management Systems
-- Backend Development
-- Software Engineering Fundamentals
+[Project](https://caresaathi.ai.studio/)
 
 ---
 
 ## 📊 GitHub Statistics
 
-![Ritesh's GitHub Stats](https://github-readme-stats.vercel.app/api?username=im-RiteshSingh&show_icons=true&theme=dark&hide_border=true)
+![GitHub Stats](https://github-readme-stats.vercel.app/api?username=im-RiteshSingh&show_icons=true&theme=dark&hide_border=true)
 
 ![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=im-RiteshSingh&layout=compact&theme=dark&hide_border=true)
 
@@ -124,9 +62,9 @@ A homecare business management platform focused on appointments, staff, billing 
 
 ## 🤝 Connect With Me
 
-- 📧 Email: [riteshlalganj4@gmail.com](mailto:riteshlalganj4@gmail.com)
-- 💻 GitHub: [im-RiteshSingh](https://github.com/im-RiteshSingh)
+📧 [Email](mailto:riteshlalganj4@gmail.com)  
+💻 [GitHub](https://github.com/im-RiteshSingh)
 
 ---
 
-⭐ Always learning, building and improving — one project at a time.
+Always learning, building and improving.
